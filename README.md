@@ -1,3 +1,6 @@
+> [!WARNING]
+> **Deprecated:** This legacy Rust repository has been archived and superseded by [SiphAI-SOC/atomic-installer](https://github.com/SiphAI-SOC/atomic-installer) (Blood implementation).
+
 # atomic-installer
 
 A single-binary Rust CLI that installs the latest PowerShell release from
